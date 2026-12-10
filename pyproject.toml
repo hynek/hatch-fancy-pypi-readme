@@ -54,10 +54,10 @@ Please check out the [documentation](https://github.com/hynek/hatch-fancy-pypi-r
 """
 
 
-[tool.pytest.ini_options]
-addopts = ["-ra", "--strict-markers", "--strict-config"]
-xfail_strict = true
-testpaths = "tests"
+[tool.pytest]
+strict = true
+testpaths = ["tests"]
+addopts = ["-ra", "--import-mode=importlib"]
 markers = ["slow: marks tests as slow (deselect with '-m \"not slow\"')"]
 filterwarnings = ["once::Warning"]
 
