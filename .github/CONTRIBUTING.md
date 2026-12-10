@@ -1,5 +1,8 @@
 # How To Contribute
 
+> [!IMPORTANT]
+> If you use LLM / "AI" tools for your contributions, please read and follow our [_Generative AI / LLM Policy_][llm].
+
 First off, thank you for considering contributing to *hatch-fancy-pypi-readme*!
 It's people like *you* who make it such a great tool for everyone.
 
@@ -15,6 +18,8 @@ Please report any harm to [Hynek Schlawack] in any way you find appropriate.
 
 - No contribution is too small!
   Please submit as many fixes for typos and grammar bloopers as you can!
+- **Only contribute code that you fully understand.**
+  See also our [AI policy][llm].
 - Try to limit each pull request to *one* change only.
 - Since we squash on merge, it's up to you how you handle updates to the main branch.
   Whether you prefer to rebase on main or merge main into your branch, do whatever is more comfortable for you.
@@ -183,3 +188,4 @@ or:
 [*tox*]: https://tox.wiki/
 [semantic newlines]: https://rhodesmill.org/brandon/2012/one-sentence-per-line/
 [*reStructuredText*]: https://www.sphinx-doc.org/en/stable/usage/restructuredtext/basics.html
+[llm]: AI_POLICY.md
