@@ -7,7 +7,7 @@ build-backend = "hatchling.build"
 name = "hatch-fancy-pypi-readme"
 version = "26.1.0.dev0"
 description = "Fancy PyPI READMEs with Hatch"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = ["hatch", "pypi", "readme", "documentation"]
 authors = [{ name = "Hynek Schlawack", email = "hs@ox.cx" }]
 license = "MIT"
@@ -18,14 +18,13 @@ classifiers = [
   "Operating System :: OS Independent",
   "Topic :: Software Development :: Build Tools",
 
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
   "Programming Language :: Python :: 3.15",
 ]
-dependencies = ["hatchling", "tomli; python_version<'3.11'"]
+dependencies = ["hatchling"]
 
 [project.entry-points.hatch]
 fancy-pypi-readme = "hatch_fancy_pypi_readme.hooks"

@@ -6,18 +6,13 @@ from __future__ import annotations
 
 import argparse
 import sys
+import tomllib
 
 from contextlib import closing
 from pathlib import Path
 from typing import TextIO
 
 from ._cli import cli_run
-
-
-if sys.version_info < (3, 11):
-    import tomli as tomllib
-else:
-    import tomllib
 
 
 def main() -> None:

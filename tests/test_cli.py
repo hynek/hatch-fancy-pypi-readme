@@ -3,13 +3,14 @@
 # SPDX-License-Identifier: MIT
 
 import sys
+import tomllib
 
 from io import StringIO
 from pathlib import Path
 
 import pytest
 
-from hatch_fancy_pypi_readme.__main__ import _maybe_load_hatch_toml, tomllib
+from hatch_fancy_pypi_readme.__main__ import _maybe_load_hatch_toml
 from hatch_fancy_pypi_readme._cli import cli_run
 
 from .utils import run
